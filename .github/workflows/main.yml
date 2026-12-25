@@ -9,3 +9,5 @@ jobs:
       - uses: actions/checkout@v5
       - name: Check website file
         run: test -f index.html
+      - name: Check website heading
+        run: grep -q "Automated Pipeline Test" index.html
